@@ -1,4 +1,4 @@
-# TESTING 
+# USELESS VIBE CODED MAGISK MODULE
 
 # Horizon Butterflow
 
@@ -19,7 +19,7 @@
 
 ## Overview
 
-**Horizon Butterflow** is an experimental Magisk module designed to provide a configurable performance framework for the Xiaomi Redmi 6, especially with the Horizon Kernel.
+**Useless module ever, not gonna lie.
 -----------------------------
 
 <p align="center">
